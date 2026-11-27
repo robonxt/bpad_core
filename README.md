@@ -1,11 +1,3 @@
-> **ARCHIVED / LEGACY REPOSITORY**
->
-> This repository is archived and no longer maintained. Active bpad development has moved to:
-> - Hardware Abstraction Layer: [`lib_bpad_hal`](https://github.com/robonxt/lib_bpad_hal)
-> - Operating System: [`bpad_OS`](https://github.com/robonxt/bpad_OS)
-> - Lua Applications / Cartridges: [`bpad_loops`](https://github.com/robonxt/bpad_loops)
-> - Web Studio: [`web-bpad-loops-studio-alpha`](https://github.com/robonxt/web-bpad-loops-studio-alpha)
-
 # bpad Core
 
 The **bpad core** repository generates custom Arduino IDE Board Manager packages for bpad hardware. It allows you to maintain custom board definitions, pinouts, and partition schemes independent of the upstream ESP32 Arduino cores.
